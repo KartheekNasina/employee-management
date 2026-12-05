@@ -1,0 +1,9 @@
+# Maven
+target/
+
+# IntelliJ
+.idea/
+*.iml
+
+# Local database credentials
+src/main/resources/application.properties
