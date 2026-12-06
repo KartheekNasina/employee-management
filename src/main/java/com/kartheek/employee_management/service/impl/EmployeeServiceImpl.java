@@ -7,6 +7,8 @@ import com.kartheek.employee_management.exception.EmployeeNotFoundException;
 import com.kartheek.employee_management.mapper.EmployeeMapper;
 import com.kartheek.employee_management.repository.EmployeeRepository;
 import com.kartheek.employee_management.service.EmployeeService;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -31,11 +33,9 @@ public class EmployeeServiceImpl implements EmployeeService {
     }
 
     @Override
-    public List<EmployeeResponseDto> getAllEmployees() {
-        return employeeRepository.findAll()
-                .stream()
-                .map(employeeMapper::toResponseDto)
-                .toList();
+    public Page<EmployeeResponseDto> getAllEmployees(Pageable pageable) {
+        return employeeRepository.findAll(pageable)
+                .map(employeeMapper::toResponseDto);
     }
 
     @Override

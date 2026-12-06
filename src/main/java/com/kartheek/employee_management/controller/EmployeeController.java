@@ -4,6 +4,8 @@ import com.kartheek.employee_management.dto.EmployeeRequestDto;
 import com.kartheek.employee_management.dto.EmployeeResponseDto;
 import com.kartheek.employee_management.service.EmployeeService;
 import jakarta.validation.Valid;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -25,8 +27,8 @@ public class EmployeeController {
     }
 
     @GetMapping
-    public List<EmployeeResponseDto> getAllEmployees() {
-        return employeeService.getAllEmployees();
+    public Page<EmployeeResponseDto> getAllEmployees(Pageable pageable) {
+        return employeeService.getAllEmployees(pageable);
     }
 
     @GetMapping("/{id}")
