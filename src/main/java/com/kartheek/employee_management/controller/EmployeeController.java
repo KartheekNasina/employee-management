@@ -6,6 +6,9 @@ import com.kartheek.employee_management.service.EmployeeService;
 import jakarta.validation.Valid;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.Pageable;
+import org.springframework.data.domain.Sort;
+import org.springframework.data.web.PageableDefault;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 
 import java.util.List;
@@ -27,8 +30,17 @@ public class EmployeeController {
     }
 
     @GetMapping
-    public Page<EmployeeResponseDto> getAllEmployees(Pageable pageable) {
-        return employeeService.getAllEmployees(pageable);
+    public ResponseEntity<Page<EmployeeResponseDto>> getAllEmployees(
+            @PageableDefault(
+                    page = 0,
+                    size = 10,
+                    sort = "id",
+                    direction = Sort.Direction.ASC
+            ) Pageable pageable) {
+
+        return ResponseEntity.ok(
+                employeeService.getAllEmployees(pageable)
+        );
     }
 
     @GetMapping("/{id}")
