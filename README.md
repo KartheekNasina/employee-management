@@ -43,3 +43,34 @@ APIs can be tested using Postman.
 
 ## Author
 Java Backend Developer
+
+## Sample API Request and Response
+
+### Create Employee
+
+**Endpoint:** `POST /api/employees`
+
+**Sample Request:**
+
+```json
+{
+  "firstName": "John",
+  "lastName": "Smith",
+  "email": "john.smith@example.com",
+  "department": "Engineering",
+  "salary": 55000
+}
+```
+
+**Sample Response:**
+
+```json
+{
+  "id": 1,
+  "firstName": "John",
+  "lastName": "Smith",
+  "email": "john.smith@example.com",
+  "department": "Engineering",
+  "salary": 55000
+}
+```
