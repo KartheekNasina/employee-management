@@ -40,24 +40,30 @@ A REST API-based Employee Management System developed using Java and Spring Boot
 - IntelliJ IDEA (optional)
 
 ### Setup Instructions
+
 1. Clone the repository:
+
    `git clone https://github.com/KartheekNasina/employee-management-system.git`
 
 2. Open the project in IntelliJ IDEA.
 
 3. Create a PostgreSQL database for the application.
 
-4. Configure the database URL, username and password in `application.properties`.
+4. Navigate to `src/main/resources/` and copy `application-example.properties` as `application.properties`.
 
-5. Build the project:
+5. Update the database URL, username and password in `application.properties` with your local PostgreSQL credentials.
+
+6. Build the project:
+
    `mvn clean install`
 
-6. Run the Spring Boot application from IntelliJ IDEA or using:
+7. Run the Spring Boot application from IntelliJ IDEA or using:
+
    `mvn spring-boot:run`
 
-7. Access the API using Postman.
+8. Access the APIs using Postman.
 
-**Note:** Configure your own database credentials. Do not commit passwords or other sensitive information.
+**Note:** Use your own database credentials. Never commit passwords or other sensitive information to GitHub.
 
 ## API Testing
 APIs can be tested using Postman.
