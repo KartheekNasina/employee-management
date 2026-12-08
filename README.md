@@ -113,3 +113,30 @@ The Postman collection is included in this repository.
 5. Execute the API requests from the imported collection.
 
 Make sure the PostgreSQL database is configured and the application is running before testing the APIs.
+
+## Sample Paginated Response
+
+**Endpoint:** `GET /api/employees?page=0&size=5`
+
+**Sample Response:**
+
+```json
+{
+  "content": [
+    {
+      "id": 1,
+      "firstName": "John",
+      "lastName": "Smith",
+      "email": "john.smith@example.com",
+      "department": "Engineering",
+      "salary": 55000
+    }
+  ],
+  "totalElements": 1,
+  "totalPages": 1,
+  "size": 5,
+  "number": 0,
+  "first": true,
+  "last": true
+}
+```
