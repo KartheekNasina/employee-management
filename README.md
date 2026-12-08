@@ -199,3 +199,10 @@ Make sure the PostgreSQL database is configured and the application is running b
   "last": true
 }
 ```
+## API Screenshots
+
+### Employee API Response
+![Employee API Response](screenshots/employee-api-response.png)
+
+### Employee Pagination Response
+![Employee Pagination Response](screenshots/employee-pagination-response.png)
