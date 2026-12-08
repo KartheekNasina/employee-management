@@ -101,3 +101,15 @@ GET /api/employees?sort=salary,desc
 ```http
 GET /api/employees?sort=firstName,asc
 ```
+## Postman API Collection
+
+The Postman collection is included in this repository.
+
+**How to use it:**
+1. Download `Employee-Management-System.postman_collection.json` from this repository.
+2. Open Postman.
+3. Click Import and select the downloaded JSON file.
+4. Start the Spring Boot application.
+5. Execute the API requests from the imported collection.
+
+Make sure the PostgreSQL database is configured and the application is running before testing the APIs.
