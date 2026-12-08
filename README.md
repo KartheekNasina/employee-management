@@ -32,17 +32,41 @@ A REST API-based Employee Management System developed using Java and Spring Boot
 | DELETE | `/api/employees/{id}` | Delete employee |
 
 ## How to Run the Project
-1. Clone the repository.
+
+### Prerequisites
+- Java 17 or later
+- Maven
+- PostgreSQL
+- IntelliJ IDEA (optional)
+
+### Setup Instructions
+1. Clone the repository:
+   `git clone https://github.com/KartheekNasina/employee-management-system.git`
+
 2. Open the project in IntelliJ IDEA.
-3. Configure your PostgreSQL database connection.
-4. Update the database credentials in your application configuration.
-5. Run the Spring Boot application.
+
+3. Create a PostgreSQL database for the application.
+
+4. Configure the database URL, username and password in `application.properties`.
+
+5. Build the project:
+   `mvn clean install`
+
+6. Run the Spring Boot application from IntelliJ IDEA or using:
+   `mvn spring-boot:run`
+
+7. Access the API using Postman.
+
+**Note:** Configure your own database credentials. Do not commit passwords or other sensitive information.
 
 ## API Testing
 APIs can be tested using Postman.
 
 ## Author
-Java Backend Developer
+
+Java Backend Developer | Spring Boot | REST API Development
+
+GitHub: https://github.com/KartheekNasina
 
 ## Sample API Request and Response
 
