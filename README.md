@@ -20,7 +20,36 @@ A REST API-based Employee Management System developed using Java and Spring Boot
 - Standardized API responses
 - Pagination and sorting
 - REST API testing using Postman
+  
+## Project Architecture
 
+The application follows a layered architecture to maintain separation of concerns and improve code maintainability.
+
+```text
+Controller Layer
+       |
+       v
+Service Layer
+       |
+       v
+Repository Layer
+       |
+       v
+PostgreSQL Database
+```
+
+### Package Structure
+
+- **controller:** Handles incoming REST API requests.
+- **service:** Contains business logic.
+- **service.impl:** Contains service implementations.
+- **repository:** Handles database operations using Spring Data JPA.
+- **entity:** Contains JPA entity classes.
+- **dto:** Defines request and response objects.
+- **mapper:** Converts entities into DTOs and vice versa.
+- **exception:** Handles custom exceptions and global exception handling.
+- **config:** Contains application configuration classes.
+  
 ## API Endpoints
 
 | Method | Endpoint | Description |
