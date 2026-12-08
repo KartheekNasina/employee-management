@@ -74,3 +74,30 @@ Java Backend Developer
   "salary": 55000
 }
 ```
+## Pagination and Sorting
+
+The employee API supports pagination and sorting.
+
+**1. Get the first 5 employees**
+
+```http
+GET /api/employees?page=0&size=5
+```
+
+**2. Get the next 5 employees**
+
+```http
+GET /api/employees?page=1&size=5
+```
+
+**3. Sort employees by salary in descending order**
+
+```http
+GET /api/employees?sort=salary,desc
+```
+
+**4. Sort employees by first name in ascending order**
+
+```http
+GET /api/employees?sort=firstName,asc
+```
